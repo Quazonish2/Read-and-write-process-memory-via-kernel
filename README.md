@@ -1,4 +1,4 @@
-# Рауsоп Driver
+# FOR EDUCATIONAL PURPOSES ONLY! Рауsоп Driver
 
 IOCTL driver base that can read and write process memory.
 
